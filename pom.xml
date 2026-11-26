@@ -2,14 +2,14 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>com.hsuforum</groupId>
 	<artifactId>HSUCommon</artifactId>
-	<version>5.1.1</version>
+	<version>5.2.0</version>
 	<packaging>jar</packaging>
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<primefaces.version>15.0.19</primefaces.version>
-		<spring.version>7.0.10</spring.version>
-		<springSecurity.version>7.1.2</springSecurity.version>
-		<springData.version>4.1.2</springData.version>
+		<spring.version>7.1.0</spring.version>
+		<springSecurity.version>7.2.0</springSecurity.version>
+		<springData.version>4.2.0</springData.version>
 		<jakartafaces.version>4.1.18</jakartafaces.version>
 		<maven.compiler.source>25</maven.compiler.source>
 		<maven.compiler.target>25</maven.compiler.target>

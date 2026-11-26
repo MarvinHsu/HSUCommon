@@ -1,8 +1,8 @@
 # HSUCommon
 
-![Version](https://img.shields.io/badge/version-5.1.1-blue)
+![Version](https://img.shields.io/badge/version-5.2.0-blue)
 ![Java](https://img.shields.io/badge/java-25-orange)
-![Spring](https://img.shields.io/badge/spring-7.0.10-green)
+![Spring](https://img.shields.io/badge/spring-7.1.0-green)
 ![License](https://img.shields.io/badge/license-Apache%202.0-brightgreen)
 
 A comprehensive **shared utilities library** for building enterprise Java applications with **type-safe, generic base classes** and utilities across all layers (Entity, DAO, Service, Web).
@@ -15,7 +15,7 @@ HSUCommon provides a **layered architecture foundation** with reusable base clas
 
 ✅ **Generic Type-Safe Base Classes** - Consistent patterns across all layers (Entity → DAO → Service → Web)  
 ✅ **Hybrid DAO Pattern Support** - Traditional DAO + Modern Spring Data JPA in unified interface  
-✅ **Modern Spring Framework** - Spring 7.0.10, Spring Data JPA 4.1.2, Spring Security 7.1.2  
+✅ **Modern Spring Framework** - Spring 7.1.0, Spring Data JPA 4.2.0, Spring Security 7.2.0
 ✅ **Jakarta EE 9+** - Full jakarta.* namespace support (not legacy javax.*)  
 ✅ **JSF & PrimeFaces** - Enterprise web UI components with managed beans  
 ✅ **Java 25 Ready** - Compiled and optimized for Java 25  
@@ -76,9 +76,9 @@ HSUCommon implements a **4-layer architecture** with generic base classes:
 | Component | Version | Scope |
 |-----------|---------|-------|
 | **Java** | 25 | Compile Target |
-| **Spring Framework** | 7.0.10 | Provided |
-| **Spring Data JPA** | 4.1.2 | Provided |
-| **Spring Security** | 7.1.2 | Provided |
+| **Spring Framework** | 7.1.0 | Provided |
+| **Spring Data JPA** | 4.2.0 | Provided |
+| **Spring Security** | 7.2.0 | Provided |
 | **Jakarta EE** | 9+ | Provided |
 | **Jakarta JPA** | 3.2.0 | Provided |
 | **Jakarta Faces (JSF)** | 4.1.18 | Provided |
@@ -94,7 +94,7 @@ HSUCommon implements a **4-layer architecture** with generic base classes:
 <dependency>
     <groupId>com.hsuforum</groupId>
     <artifactId>HSUCommon</artifactId>
-    <version>5.1.1</version>
+    <version>5.2.0</version>
 </dependency>
 ```
 
@@ -269,7 +269,7 @@ mvn clean package -DskipTests
 
 ### Output
 
-- **JAR:** `target/HSUCommon-5.1.1.jar`
+- **JAR:** `target/HSUCommon-5.2.0.jar`
 - **Target:** Java 25 compatible, ready for use as a shared dependency
 
 ## 📚 Documentation
@@ -339,7 +339,8 @@ See [AGENTS.md](AGENTS.md) for detailed workflow guides per role.
 
 | Version | Release Date | Java | Spring | Key Changes |
 |---------|--------------|------|--------|-------------|
-| 5.1.1 | 2026-10-25 | 25 | 7.0.10 | Current stable release |
+| 5.2.0 | — | 25 | 7.1.0 | Current version |
+| 5.1.1 | 2026-10-25 | 25 | 7.0.10 | Previous release |
 | 5.1.0 | Earlier | 21 | 7.0.8 | Jakarta EE 9+ migration |
 
 ## 📄 License
@@ -355,4 +356,4 @@ For questions about HSUCommon patterns and conventions, refer to:
 
 ---
 
-**HSUCommon v5.1.1** | Shared Utilities Library for Enterprise Java Applications | Java 25 • Spring 7.0.10 • Jakarta EE 9+
+**HSUCommon v5.2.0** | Shared Utilities Library for Enterprise Java Applications | Java 25 • Spring 7.1.0 • Jakarta EE 9+
