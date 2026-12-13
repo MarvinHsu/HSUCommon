@@ -6,7 +6,7 @@
 	<packaging>jar</packaging>
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<primefaces.version>15.0.19</primefaces.version>
+		<primefaces.version>16.0.1</primefaces.version>
 		<spring.version>7.1.0</spring.version>
 		<springSecurity.version>7.2.0</springSecurity.version>
 		<springData.version>4.2.0</springData.version>
